@@ -1,0 +1,29 @@
+# Elite Global Consultants
+
+> Elite Global Consultants is a professional services firm in Sacramento, California, offering tax preparation and planning, immigration document assistance, business formation and consulting, and bookkeeping and payroll support for individuals, families, and businesses. The website is available in English and Dari.
+
+## Contact
+
+- Phone: (916) 617-0632
+- Email: elite.consultants.us@gmail.com
+- Office: 3550 Watt Ave Suite #140 Office #213, Sacramento, CA 95821
+- Website: https://elite-consultants.us/
+
+## Services
+
+- Tax Preparation & Planning: individual tax returns, self-employed and 1099 returns, business tax preparation, tax planning and document review.
+- Immigration Document Assistance: citizenship form assistance, green card renewal paperwork, travel document form assistance, and family petition document organization. Nonlegal document assistance only — legal questions belong with an immigration attorney or authorized representative.
+- Business Formation & Consulting: LLC and corporation formation support, business licensing guidance, business planning, and operational consulting.
+- Bookkeeping & Payroll: monthly bookkeeping, bank reconciliation, financial reporting, and payroll administration support.
+
+## Pages
+
+- Home: https://elite-consultants.us/#home
+- Tax services: https://elite-consultants.us/#tax
+- Immigration: https://elite-consultants.us/#immigration
+- Business consulting: https://elite-consultants.us/#business
+- Bookkeeping & payroll: https://elite-consultants.us/#accounting
+- About: https://elite-consultants.us/#about
+- Resources: https://elite-consultants.us/#resources
+- Contact: https://elite-consultants.us/#contact
+- Request an appointment: https://elite-consultants.us/#booking
