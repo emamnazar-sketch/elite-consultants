@@ -1,6 +1,6 @@
-# Elite Global Consultants
+# Elite Global Consultant
 
-> Elite Global Consultants is a professional services firm in Sacramento, California, offering tax preparation and planning, immigration document assistance, business formation and consulting, and bookkeeping and payroll support for individuals, families, and businesses. The website is available in English, Dari, and Pashto.
+> Elite Global Consultant is a professional services firm in Sacramento, California, offering tax preparation and planning, immigration document assistance, business formation and consulting, and bookkeeping and payroll support for individuals, families, and businesses. The website is available in English, Dari, and Pashto.
 
 ## Contact
 
@@ -27,3 +27,7 @@
 - Resources: https://elite-consultants.us/#resources
 - Contact: https://elite-consultants.us/#contact
 - Request an appointment: https://elite-consultants.us/#booking
+
+## Reviews
+
+- Rated 5.0 from 19 Google reviews on the business Google Business Profile. Real client reviews are shown in a carousel on every page of the website.
