@@ -27,6 +27,12 @@
 - Resources: https://elite-consultants.us/#resources
 - Contact: https://elite-consultants.us/#contact
 - Request an appointment: https://elite-consultants.us/#booking
+- Privacy Policy: https://elite-consultants.us/privacy.html
+- Terms of Service: https://elite-consultants.us/terms.html
+
+## Messaging
+
+- The website has a chat widget where visitors can ask a question and opt in to text messages from Elite Global Consultants LLC. Text messaging terms are in the Terms of Service, and our handling of mobile numbers is described in the Privacy Policy.
 
 ## Reviews
 
