@@ -1,6 +1,6 @@
-# Elite Global Consultant
+# Elite Global Consultants
 
-> Elite Global Consultant is a professional services firm in Sacramento, California, offering tax preparation and planning, immigration document assistance, business formation and consulting, and bookkeeping and payroll support for individuals, families, and businesses. The website is available in English, Dari, and Pashto.
+> Elite Global Consultants is a professional services firm in Sacramento, California, offering tax preparation and planning, immigration document assistance, business formation and consulting, and bookkeeping and payroll support for individuals, families, and businesses. The website is available in English, Dari, and Pashto.
 
 ## Contact
 
@@ -15,7 +15,10 @@
 - Immigration Document Assistance: citizenship form assistance, green card renewal paperwork, travel document form assistance, and family petition document organization. Nonlegal document assistance only — legal questions belong with an immigration attorney or authorized representative.
 - Business Formation & Consulting: LLC and corporation formation support, business licensing guidance, business planning, and operational consulting.
 - Bookkeeping & Payroll: monthly bookkeeping, bank reconciliation, financial reporting, and payroll administration support.
-- Also available through the intake form: Afghan passport application assistance, DMV registration help, life insurance, and travel services (ticket booking).
+- Afghan Passport Application Assistance: help preparing Afghan passport applications and renewals — forms, document checklists, and submission preparation. Passports are issued by the Afghan authorities.
+- DMV Registration Help: assistance with California vehicle registration paperwork, renewals, and title transfers. Private service, not the DMV — official fees and decisions remain with the California DMV.
+- Life Insurance: guidance on life insurance options and application assistance for individuals and families. Policies are issued by licensed insurance carriers.
+- Travel Services (Ticket Booking): flight and ticket booking help for individuals, families, and groups — domestic and international. Fares and availability come from the airlines.
 
 ## Pages
 
